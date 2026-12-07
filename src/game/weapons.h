@@ -544,6 +544,11 @@ WPFVARK(IDF_GAMEMOD, 0, damagelimb, FVAR_MIN, FVAR_MAX,
     0.35f,      0.35f,      0.35f,      0.35f,      0.35f,      0.35f,      0.35f,      0.55f,      0.3f,       0.3f,       0.35f,      0.3f,       0.35f,      0.35f,      0.35f,      0.35f,      0.35f,      0.35f,
     0.5f,       0.35f,      0.5f,       0.35f,      0.35f,      0.35f,      0.35f,      0.55f,      0.35f,      0.3f,       0.5f,       0.3f,       0.35f,      0.35f,      0.35f,      0.5f,       0.35f,      0.5f
 );
+
+WPVAR(IDF_PERSIST, 0, damagemergedelay, 0, FVAR_MAX,
+    50,          0,         0,          50,         100,        150,        150,        150,        50,         150,        0,          150,        150,        50,         100,        0,          150,        150
+);
+
 WPFVARK(IDF_GAMEMOD, 0, damageself, FVAR_MIN, FVAR_MAX,
     1.0f,       1.0f,       1.0f,       1.0f,       1.0f,       1.0f,       1.0f,       1.0f,       1.0f,       1.0f,       1.0f,       1.0f,       1.0f,       1.0f,       1.0f,       1.0f,       0.4f,       1.0f,
     1.0f,       1.0f,       1.0f,       1.0f,       1.0f,       0.0f,       1.0f,       1.0f,       1.0f,       1.0f,       1.0f,       1.0f,       1.0f,       1.0f,       1.0f,       1.0f,       1.0f,       1.0f,

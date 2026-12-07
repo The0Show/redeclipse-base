@@ -2508,7 +2508,7 @@ namespace game
                 else if(bleedfunc) damagetype = damagemerge::BLEED;
                 else if(shockfunc) damagetype = damagemerge::SHOCK;
                 else if(corrodefunc) damagetype = damagemerge::CORRODE;
-                pushdamagemerge(d, v, damagetype, weap, flags, fromweap, fromflags, damage, damagemergedelay, damagemergetime, damagemergecombine);
+                pushdamagemerge(d, v, damagetype, weap, flags, fromweap, fromflags, damage, W(weap, damagemergedelay), damagemergetime, damagemergecombine);
                 if(!material && damagetype == damagemerge::HURT && d != v) damagedirs.add(d, v, damage);
 
                 if(!material && damagetype == damagemerge::HURT)
